@@ -13,7 +13,7 @@ Power off a server (force stop).
 <?php
 use Exploriment\HetznerCloud;
 
-$action = Servers::powerOff(1);
+$action = HetznerCloud\Servers::powerOff(1);
 
 echo $action->getStatus();
 ```
