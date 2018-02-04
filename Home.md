@@ -8,7 +8,10 @@ You can install this library via [Composer](http://getcomposer.org/). Run the fo
 composer require exploriment/hcloud-php
 ```
 
-## Usage
+## Documentation and examples
+
+Full technical documentation can be found in `DOCUMENTATION.md`. The more user-friendly documentation can be found in the [wiki](https://github.com/Exploriment/hcloud-php/wiki/resources).
+
 ### HetznerCloud
 
 ```php
@@ -20,6 +23,25 @@ use Exploriment\HetznerCloud;
  * make API calls using this library!
  */
 HetznerCloud\HetznerCloud::setToken('my_token_here');
+
+// retrieve the pricing object
+$pricing = HetznerCloud\HetznerCloud::getPricing();
+
+/**
+ * retrieve the rate limit status, returns the following:
+ * 
+ * object(stdClass)#1 (3) {
+ *    ["limit"]=>
+ *    int(0)
+ *    ["remaining"]=>
+ *    int(0)
+ *    ["reset"]=>
+ *    int(1517655111)
+ *  }
+ * 
+ * values of these will be `null` if no requests to the API were made
+ */
+$rateLimit = HetznerCloud\HetznerCloud::getRateLimit();
 ```
 
 ## Prerequisites and dependencies
@@ -30,5 +52,5 @@ HetznerCloud\HetznerCloud::setToken('my_token_here');
 - [Laravel Collections](https://laravel.com/docs/5.4/collections)
 - [GuzzlePHP](http://docs.guzzlephp.org/en/stable/)
 
-## License
+# License
 MIT
