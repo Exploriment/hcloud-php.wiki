@@ -1,13 +1,13 @@
 Available resources are:
-- `Actions`
-- `Servers`
-- `FloatingIps`
-- `SshKeys`
-- `ServerTypes`
-- `Locations`
-- `Datacenters`
-- `Images`
-- `ISOs`
+- [`Actions`](https://github.com/Exploriment/hcloud-php/wiki/Resources:-Actions)
+- [`Servers`](https://github.com/Exploriment/hcloud-php/wiki/Resources:-Servers)
+- [`FloatingIps`](https://github.com/Exploriment/hcloud-php/wiki/Resources:-FloatingIps)
+- [`SshKeys`](https://github.com/Exploriment/hcloud-php/wiki/Resources:-SshKeys)
+- [`ServerTypes`](https://github.com/Exploriment/hcloud-php/wiki/Resources:-ServerTypes)
+- [`Locations`](https://github.com/Exploriment/hcloud-php/wiki/Resources:-Locations)
+- [`Datacenters`](https://github.com/Exploriment/hcloud-php/wiki/Resources:-Datacenters)
+- [`Images`](https://github.com/Exploriment/hcloud-php/wiki/Resources:-Images)
+- [`ISOs`](https://github.com/Exploriment/hcloud-php/wiki/Resources:-ISOs)
 
 ## Common methods
 All resources have the following methods in common:
