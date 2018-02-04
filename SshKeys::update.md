@@ -1,5 +1,8 @@
 Rename a SSH key.
 
+### Alias
+* `::rename()`
+
 ### Parameters
 | Parameter | Type | Description |
 |:-----------|:---------|:---------|
