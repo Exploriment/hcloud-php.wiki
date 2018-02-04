@@ -1,2 +1,6 @@
 * [README.md](home)
-* [Resources](resources)
+* [Resources introduction](resources)
+  * [Actions](resources-actions)
+  * [Actions](resources-actions)
+  * [Actions](resources-actions)
+  * [Actions](resources-actions)
