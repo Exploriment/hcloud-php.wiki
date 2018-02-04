@@ -16,7 +16,7 @@ Shutdown a server.
 <?php
 use Exploriment\HetznerCloud;
 
-$action = Servers::shutdown(1);
+$action = HetznerCloud\Servers::shutdown(1);
 
 echo $action->getStatus();
 ```
