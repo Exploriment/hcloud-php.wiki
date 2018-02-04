@@ -13,7 +13,7 @@ Delete a server.
 <?php
 use Exploriment\HetznerCloud;
 
-$action = Servers::delete(1);
+$action = HetznerCloud\Servers::delete(1);
 
 echo $action->getStatus();
 ```
