@@ -1,4 +1,4 @@
-Power off a server (force stop).
+Reset the root password for a server
 
 ### Parameters
 | Parameter | Type | Description |
