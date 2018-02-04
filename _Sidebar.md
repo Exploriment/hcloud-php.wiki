@@ -1,3 +1,4 @@
+## Navigation
 * [README.md](home)
 * [Resources introduction](resources)
   * [Actions](https://github.com/Exploriment/hcloud-php/wiki/resources:-actions)
