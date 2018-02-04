@@ -32,4 +32,7 @@
   * [Locations](https://github.com/Exploriment/hcloud-php/wiki/resources:-locations)
   * [Datacenters](https://github.com/Exploriment/hcloud-php/wiki/resources:-datacenter)
   * [Images](https://github.com/Exploriment/hcloud-php/wiki/resources:-images)
+    * [`::update`](https://github.com/Exploriment/hcloud-php/wiki/Images::update)
+    * [`::convert`](https://github.com/Exploriment/hcloud-php/wiki/Images::convert)
+    * [`::delete`](https://github.com/Exploriment/hcloud-php/wiki/Images::delete)
   * [ISOs](https://github.com/Exploriment/hcloud-php/wiki/resources:-isos)
