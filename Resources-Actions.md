@@ -1,0 +1,1 @@
+The action resource does not have any special methods.
