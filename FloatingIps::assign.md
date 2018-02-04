@@ -4,7 +4,7 @@ Assign a floating IP to a server
 | Parameter | Type | Description |
 |:-----------|:---------|:---------|
 | `$id` | int | Floating IP ID |
-| `$server` | int/string/[Server](https://github.com/Exploriment/hcloud-php/wiki/resources:-servers#server-object) | Server ID or [Server object](https://github.com/Exploriment/hcloud-php/wiki/resources:-servers#server-object) |
+| `$server` | int/[Server](https://github.com/Exploriment/hcloud-php/wiki/resources:-servers#server-object) | Server ID or [Server object](https://github.com/Exploriment/hcloud-php/wiki/resources:-servers#server-object) |
 
 ### Returns
 [Action object](https://github.com/Exploriment/hcloud-php/wiki/resources:-actions#action-object)
