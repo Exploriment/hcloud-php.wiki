@@ -28,7 +28,7 @@
     * [`::delete`](https://github.com/Exploriment/hcloud-php/wiki/Servers::delete)
   * [FloatingIps](https://github.com/Exploriment/hcloud-php/wiki/resources:-floatingips)
   * [SshKeys](https://github.com/Exploriment/hcloud-php/wiki/resources:-sshkeys)
-    * [`::create`](https://github.com/Exploriment/hcloud-php/wiki/SshKeys::update)
+    * [`::create`](https://github.com/Exploriment/hcloud-php/wiki/SshKeys::create)
     * [`::update`](https://github.com/Exploriment/hcloud-php/wiki/SshKeys::update)
     * [`::rename`](https://github.com/Exploriment/hcloud-php/wiki/SshKeys::update)
     * [`::delete`](https://github.com/Exploriment/hcloud-php/wiki/SshKeys::delete)
