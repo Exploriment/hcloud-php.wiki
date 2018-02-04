@@ -30,6 +30,7 @@
   * [SshKeys](https://github.com/Exploriment/hcloud-php/wiki/resources:-sshkeys)
     * [`::create`](https://github.com/Exploriment/hcloud-php/wiki/SshKeys::update)
     * [`::update`](https://github.com/Exploriment/hcloud-php/wiki/SshKeys::update)
+    * [`::rename`](https://github.com/Exploriment/hcloud-php/wiki/SshKeys::update)
     * [`::delete`](https://github.com/Exploriment/hcloud-php/wiki/SshKeys::delete)
   * [ServerTypes](https://github.com/Exploriment/hcloud-php/wiki/resources:-servertypes)
   * [Locations](https://github.com/Exploriment/hcloud-php/wiki/resources:-locations)
