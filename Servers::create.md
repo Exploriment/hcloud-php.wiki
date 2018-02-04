@@ -1,7 +1,7 @@
 ### Parameters
 | Parameter | Type | Description |
 |:-----------|:---------|:---------|
-| `$config` | [`Configs\Server`](https://github.com/Exploriment/hcloud-php/wiki/Server::create#server-configuration-object) | Server configuration |
+| `$config` | [`Configs\Server`](https://github.com/Exploriment/hcloud-php/wiki/Servers::create#server-configuration-object) | Server configuration |
 
 ### Returns
 [ServerCreation object](https://github.com/Exploriment/hcloud-php/wiki/objects:-servercreation)
