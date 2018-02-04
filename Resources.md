@@ -43,7 +43,7 @@ foreach($servers as $server)
     echo $server->getName();
 }
 
-// does we have another page with servers?
+// do we have another page with servers?
 $hasNextPage = HetznerCloud\Servers::hasNextPage();
 
 // if we do, then we retrieve the next page
