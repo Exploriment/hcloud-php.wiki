@@ -1,4 +1,3 @@
-# Resources
 Available resources are:
 - `Actions`
 - `Servers`
@@ -10,6 +9,7 @@ Available resources are:
 - `Images`
 - `ISOs`
 
+## Common methods
 All resources have the following methods in common:
 
 | Method (replace `Resource` with the resource name) | Description | Returns |
