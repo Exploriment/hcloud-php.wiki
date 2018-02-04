@@ -13,7 +13,7 @@ Reset a server (force restart).
 <?php
 use Exploriment\HetznerCloud;
 
-$action = Servers::reset(1);
+$action = HetznerCloud\Servers::reset(1);
 
 echo $action->getStatus();
 ```
