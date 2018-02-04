@@ -14,7 +14,7 @@ Rename a server.
 <?php
 use Exploriment\HetznerCloud;
 
-$server = Servers::rename(1, 'My new name');
+$server = HetznerCloud\Servers::rename(1, 'My new name');
 
 echo $server->getName();
 ```
