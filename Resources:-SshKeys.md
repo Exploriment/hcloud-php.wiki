@@ -1,5 +1,5 @@
 ## Special methods
-* [`::create`](https://github.com/Exploriment/hcloud-php/wiki/SshKeys::update) - Create a new SSH key.
+* [`::create`](https://github.com/Exploriment/hcloud-php/wiki/SshKeys::create) - Create a new SSH key.
 * [`::update`](https://github.com/Exploriment/hcloud-php/wiki/SshKeys::update) - Rename a SSH key.
 * [`::rename`](https://github.com/Exploriment/hcloud-php/wiki/SshKeys::update) - Rename a SSH key (alias).
 * [`::delete`](https://github.com/Exploriment/hcloud-php/wiki/SshKeys::delete) - Delete a SSH key.
