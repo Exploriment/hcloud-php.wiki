@@ -16,7 +16,7 @@ Soft-reboot a server.
 <?php
 use Exploriment\HetznerCloud;
 
-$action = Servers::reboot(1);
+$action = HetznerCloud\Servers::reboot(1);
 
 echo $action->getStatus();
 ```
