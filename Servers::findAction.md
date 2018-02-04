@@ -14,7 +14,7 @@ Retrieve a specific action object for a Server.
 <?php
 use Exploriment\HetznerCloud;
 
-$action = Servers::findAction(1, 1);
+$action = HetznerCloud\Servers::findAction(1, 1);
 
 echo $action->getStatus();
 ```
