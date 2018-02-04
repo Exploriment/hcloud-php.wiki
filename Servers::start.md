@@ -16,7 +16,7 @@ Start a server (power on).
 <?php
 use Exploriment\HetznerCloud;
 
-$action = Servers::start(1);
+$action = HetznerCloud\Servers::start(1);
 
 echo $action->getStatus();
 ```
