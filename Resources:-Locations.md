@@ -9,7 +9,7 @@ The `Location` object has the following methods:
 use Exploriment\HetznerCloud;
 
 // retrieve the location
-$location = HetznerCloud\Location::find(1);
+$location = HetznerCloud\Locations::find(1);
 
 // returns the location ID (int)
 $location->getId();
