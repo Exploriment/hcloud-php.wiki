@@ -9,7 +9,7 @@ Enabling rescue mode will not reboot your server — you will have to do this yo
 |:-----------|:---------|:---------|:---------|:---------|
 | `$id` | int | Server ID | No | - |
 | `$type` | string | Type of rescue system to boot, must one one of: `linux32`, `linux64`, `freebsd64` | No | `linux64` |
-| `$ssh_keys` | array | Array of SSH key IDs which should be injected into the rescue system | Yes | `array( )` |
+| `$ssh_keys` | array | Array of SSH key IDs which should be injected into the rescue system | Yes | `array()` |
 
 ### Returns
 [ActionPasswordReset object](https://github.com/Exploriment/hcloud-php/wiki/objects:-actionpasswordreset)
