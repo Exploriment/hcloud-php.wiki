@@ -30,7 +30,7 @@
   * [SshKeys](https://github.com/Exploriment/hcloud-php/wiki/resources:-sshkeys)
   * [ServerTypes](https://github.com/Exploriment/hcloud-php/wiki/resources:-servertypes)
   * [Locations](https://github.com/Exploriment/hcloud-php/wiki/resources:-locations)
-  * [Datacenters](https://github.com/Exploriment/hcloud-php/wiki/resources:-datacenter)
+  * [Datacenters](https://github.com/Exploriment/hcloud-php/wiki/resources:-datacenters)
   * [Images](https://github.com/Exploriment/hcloud-php/wiki/resources:-images)
     * [`::update`](https://github.com/Exploriment/hcloud-php/wiki/Images::update)
     * [`::convert`](https://github.com/Exploriment/hcloud-php/wiki/Images::convert)
