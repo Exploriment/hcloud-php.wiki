@@ -26,6 +26,7 @@
     * [`::attachIso`](https://github.com/Exploriment/hcloud-php/wiki/Servers::attachIso)
     * [`::detachIso`](https://github.com/Exploriment/hcloud-php/wiki/Servers::detachIso)
     * [`::changeDnsPtr`](https://github.com/Exploriment/hcloud-php/wiki/Servers::changeDnsPtr)
+    * [`::changeProtection`](https://github.com/Exploriment/hcloud-php/wiki/Servers::changeProtection)
     * [`::delete`](https://github.com/Exploriment/hcloud-php/wiki/Servers::delete)
   * [FloatingIps](https://github.com/Exploriment/hcloud-php/wiki/resources:-floatingips)
     * [`::findAction`](https://github.com/Exploriment/hcloud-php/wiki/FloatingIps::findAction)
