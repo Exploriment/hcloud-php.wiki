@@ -6,7 +6,7 @@ Floating IPs assigned to the server are not affected by this
 | Parameter | Type | Description |
 |:-----------|:---------|:---------|
 | `$id` | int | Server ID |
-| `$ip` | string | IP address (IPV4 or IPV6) |
+| `$ip` | string | A single IPV4 or IPV6 address |
 | `$dns_ptr` | null/string | Hostname to set as a reverse DNS PTR entry, will reset to original default value if `null` |
 
 ### Returns
