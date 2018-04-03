@@ -75,16 +75,22 @@ $server->isUnknown();
 // returns the time when the server was created (string)
 $server->getCreated();
 
-// returns public network information
+// returns public network information (object)
 $net = $server->getPublicNet();
 
-// returns ipv4 information
-$net->getIpv4();
+// returns ipv4 information (object)
+$ipv4 = $net->getIpv4();
+$ipv4->ip; // string
+$ipv4->blocked; // boolean
+$ipv4->dns_ptr; // string
 
-// returns ipv6 information
-$net->getIpv6();
+// returns ipv6 information (object)
+$ipv6 = $net->getIpv6();
+$ipv6->ip; // string
+$ipv6->blocked; // boolean
+$ipv6->dns_ptr; // array
 
-// returns assigned floating ips ids
+// returns assigned floating ips ids (array)
 $net->getFloatingIps();
 
 /**
