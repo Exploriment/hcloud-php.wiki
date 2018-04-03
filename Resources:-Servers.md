@@ -22,6 +22,8 @@
 * [`::attachIso`](https://github.com/Exploriment/hcloud-php/wiki/Servers::attachIso) - Attach an ISO.
 * [`::detachIso`](https://github.com/Exploriment/hcloud-php/wiki/Servers::detachIso) - Detach an ISO.
 * [`::changeDnsPtr`](https://github.com/Exploriment/hcloud-php/wiki/Servers::changeDnsPtr) - Changes the hostname that will appear when getting the hostname belonging to the primary IPs (ipv4 and ipv6) of this server.
+* [`::changeProtection`](https://github.com/Exploriment/hcloud-php/wiki/Servers::changeProtection) - Changes the protection configuration of the server.
+* [`::requestConsole`](https://github.com/Exploriment/hcloud-php/wiki/Servers::requestConsole) - Requests credentials for remote access.
 * [`::delete`](https://github.com/Exploriment/hcloud-php/wiki/Servers::delete) - Delete a server.
 
 ## Server object
@@ -74,7 +76,16 @@ $server->isUnknown();
 $server->getCreated();
 
 // returns public network information
-$server->getPublicNet();
+$net = $server->getPublicNet();
+
+// returns ipv4 information
+$net->getIpv4();
+
+// returns ipv6 information
+$net->getIpv6();
+
+// returns assigned floating ips ids
+$net->getFloatingIps();
 
 /**
  * returns the server type
